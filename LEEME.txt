@@ -1,0 +1,18 @@
+NEXO 1.1.0 — Laboratorio de gematría
+
+1. DESCOMPRIME todos los archivos.
+2. Abre index.html para probar la aplicación.
+3. Abre README.html para las instrucciones y los límites.
+
+CLOUDFLARE PAGES
+Crea un proyecto Pages con carga directa de archivos y arrastra este ZIP.
+index.html está en la raíz; no necesitas compilar, Workers, claves ni bases de datos.
+
+Contenido: 41 cifrados, editor, comparador, diccionario español, números, fechas y calendarios, Biblia RV1909, Strong.
+
+El cuaderno es local: usa Exportar mi cuaderno para una copia de seguridad.
+La web no incorpora autenticación. Un enlace publicado como público es accesible a quien lo conozca.
+
+Cobertura funcional: docs/COBERTURA.md
+Fuentes y licencias: docs/FUENTES.md
+Comprobaciones y límites de pruebas: docs/VERIFICACION.md

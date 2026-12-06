@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "Nexo — Gematria and Computational Text Analysis Laboratory"
+type: software
+authors:
+  - given-names: Alex
+    family-names: Diego Sánchez
+    orcid: "https://orcid.org/0009-0003-6784-0784"
+version: "1.1.0"
+url: "https://gematria.blog/"
+license: GPL-3.0-or-later
+keywords:
+  - gematria
+  - computational text analysis
+  - digital humanities
+  - number theory
+  - civil calendars
+  - JavaScript

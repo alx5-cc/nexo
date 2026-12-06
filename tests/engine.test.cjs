@@ -1,0 +1,15 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const N = require('../engine.js');
+const cipher = id => N.ciphers.find(c => c.id === id);
+const calc = (text,id) => N.calculate(text,cipher(id)).total;
+test('41 built-in ciphers',()=>assert.equal(N.ciphers.length,41));
+test('Gematria ordinal',()=>assert.equal(calc('Gematria','en-ordinal'),74n));
+test('Hebrew with vowels',()=>assert.equal(calc('שָׁלוֹם','hebrew'),376n));
+test('Greek isopsephy',()=>assert.equal(calc('Ἰησοῦς','greek'),888n));
+test('Anagrams in ordinal',()=>assert.equal(calc('Amor','en-ordinal'),calc('Roma','en-ordinal')));
+test('Leap-year interval',()=>assert.equal(N.dateDiff('2024-02-28','2024-03-01').days,2));
+test('Gregorian/Julian round trip',()=>assert.equal(N.convertCalendar(2024,2,16,'julian'),'2024-02-29'));
+test('Exact factors',()=>assert.deepEqual(N.factor(74n),[2n,37n]));
+test('Base conversion',()=>assert.equal(N.fromBase('4a',16),74n));
+test('Prime test',()=>{assert.equal(N.isPrime(97n),true);assert.equal(N.isPrime(91n),false)});
