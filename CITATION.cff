@@ -7,7 +7,9 @@ authors:
     family-names: Diego Sánchez
     orcid: "https://orcid.org/0009-0003-6784-0784"
 version: "1.1.0"
+doi: "10.5281/zenodo.24908812"
 url: "https://gematria.blog/"
+repository-code: "https://github.com/alx5-cc/nexo"
 license: GPL-3.0-or-later
 keywords:
   - gematria
