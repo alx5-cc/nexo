@@ -27,4 +27,11 @@ Código de aplicación / Application code: GPL-3.0-or-later (`LICENSE.txt`). Las
 
 ## Citation / Cita
 
-Use `CITATION.cff`. No DOI is asserted until a real identifier is issued by Zenodo.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908812.svg)](https://doi.org/10.5281/zenodo.24908812)
+
+- Author: Alex Diego Sánchez (alx5)
+- Version: 1.1.0
+- DOI: https://doi.org/10.5281/zenodo.24908812
+- ORCID: https://orcid.org/0009-0003-6784-0784
+
+Please use `CITATION.cff` when citing this software.
